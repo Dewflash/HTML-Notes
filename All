@@ -1,0 +1,120 @@
+Commenting:
+<!-- -->
+<h> tag, your text will just look like "plain text"—small, unformatted, and all bunched together.
+
+<h1>: The Main Title (The biggest and most important). You should generally only have one of these per page so Google and screen readers know what the page is actually about.
+
+<h2>: A Section Headline (Like a chapter title).
+
+<h3>: A Sub-section (A specific topic inside that chapter).
+
+<h4> to <h6>: Getting smaller and more specific.
+
+<p> is the Body Text, creates a paragraph
+
+<ul>: unordered lists
+<ol>: ordered list
+<li>: item
+        <ul>
+          <li>catnip</li>
+          <li>laser pointers</li>
+          <li>lasagna</li>
+        </ul>
+
+
+Void elements, no closing tag:
+-	Can have additional but unnecessary characters like / in <img />
+
+Attributes:
+<element attribute="value"></element>
+
+Anchor:
+<a href="https://www.freecodecamp.org/news/" target="_blank">Visit freeCodeCamp</a>
+-	<a>:  makes a link. 
+-	href attribute: the destination
+-	target="_blank": opens link in new browser tab
+
+ Image: 
+<img src="dog.jpg" alt="A cute dog">
+-	<img> allows for image
+-	src attribute is used to specify the location for that image
+-	alt attribute is used to provide short, descriptive text for the images
+
+Checkbox:
+<input type="checkbox" checked />
+-	<input>: allows for input
+-	type=”checkbox”: selects input type
+-	checked: checked by default 
+
+Input text:
+<input type="text" disabled>
+-	<input>: allows for input
+-	type=”text”: selects input type
+-	disabled: disabled by default
+
+Link
+<link rel="stylesheet" href="./styles.css" />
+-	<link>: link to external resources like stylesheets and site icons
+-	rel: specify relationship with linked resource (stylesheet, icon)
+-	href: specify location of URL of external resource
+-	./: tells the computer to look in the current folder, or directory, for the styles.css file
+Place in the head element
+
+Boilerplate:
+<!DOCTYPE html>
+<html lang="en">					language of HTML
+  <head>
+    <meta charset="utf-8" />		UTF-8 Character Encoding: method of com storage
+    <meta					character encoding, page preview
+       name="viewport"
+       content="width=device-width, initial-scale=1.0" />
+    <title>freeCodeCamp</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+  </body>
+</html>
+
+Image turned into link:
+<a href="example-link">
+  <img src="image-link.jpg" alt="A photo of a cat.">
+</a>
+
+Figure:
+-	<figure></figure> allows self-contained content, associating image with caption
+-	<figcaption></figcaption> to enclose caption
+
+Division
+<div>: A generic container, group sections of the page.
+
+Section
+<section>: Sectioning content, usually in <body>
+-	Is a semantic element: Elements that carry meaning to both the browser and the developer.
+o	Function: Tells the browser exactly what kind of content is inside (e.g., a specific chapter, a thematic grouping, or a distinct part of a page).
+o	Benefit: Improves Accessibility (Screen readers can navigate the page better) and SEO (Search engines understand your site structure).
+
+Tag	Purpose	Example
+<strong>	Make text Bold	<strong>Careful!</strong>
+<em>	Make text Italic (Emphasis)	<em>Really?</em>
+<br>	A simple line break	(Moves text to the next line)
+<button>	A clickable button	<button>Submit</button>
+
+Identifiers:
+<h1 id="title">Movie Review Page</h1>
+id attribute: adds a unique identifier to an HTML element.
+-	Identified by #name in CSS
+
+Css:
+#title {
+  color: red;
+}
+
+<div class="box red-box"></div>
+-	Class attribute allows multiple class
+-	Separate using space
+-	Used for when a set of styles is applied to many elements
+
+
+<span>: Like a <div>, but for small bits of text inside a paragraph.
+
+
